@@ -16,7 +16,8 @@ public class test {
             // SMSNotif(null, null),
             // new PushNotif(null, null),
             new EmailNotif("uwu@hotmail.com", "Documentos Importantes", "Te mando los documentos de la NASA por aquí, por hotmail. Nada malo puede pasar"),
-            new SMSNotif("5514123704", "REGISTRA TU LÍNEA YA YA YA. NOS URGE QUE LO HAGAS O PERDEMOS MILLONES."),
+            new SMSNotif("666", "REGISTRA TU LÍNEA YA YA YA. NOS URGE QUE LO HAGAS O PERDEMOS MILLONES."),
+            new SMSNotif("5514123704", "Ni tu padre ni tu madre te quieren conmigo..."),
             new PushNotif("jUy485", "No sé qué es una push la verdad.")
         };
 
